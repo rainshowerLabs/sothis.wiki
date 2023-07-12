@@ -1,0 +1,11 @@
+# Welcome to the sothis wiki!
+
+Sothis is a tool for replaying historical state, and tracking storage slot changes.
+
+It has 4 mode:
+* `historic` - The default mode. Replay blocks to a local testnet node. Useful for testing protocols to see how they behave in real market conditions.
+* `live` - Replay blocks as they come to a a local testnet node. Useful for experimenting and testing interactions on a production network without risking funds.
+* `track` - Track the change of a storage slot. Designed to be used with the live and historic modes.
+* `fast_track` - Track the changes of a historic storage slot. 
+
+For more details, check the associated wiki page for each mode.
