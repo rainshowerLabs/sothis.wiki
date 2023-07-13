@@ -9,3 +9,12 @@ It has 4 mode:
 * `fast_track` - Track the changes of a historic storage slot. 
 
 For more details, check the associated wiki page for each mode.
+
+# Installation
+
+Sothis is a rust crate. You can install it with cargo:
+`cargo install sothis`
+
+# FAQ and troubleshooting
+
+Please check out the dedicated section on the sidebar for common questions and answers.
