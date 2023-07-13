@@ -21,3 +21,6 @@ To use this mode you need to specify the following parameters:
 ## Using the live mode in conjunction with the tracking mode
 
 If you are looking to track a storage variable on a live network, you can do so by running 2 instances of sothis. One for live replay, and the other in the tracking mode. 
+
+# FAQ and troubleshooting
+Please see the dedicated FAQ section on the sidebar.
