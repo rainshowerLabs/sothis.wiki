@@ -12,6 +12,7 @@ To use this mode you need to specify the following parameters:
 ## Optional parameters
 - `--exit_on_tx_fail`: Exits sothis if a transaction/block failed to replay
 - `--entropy_threshold`: The percentage of transaction replay failures in a block, at which we will trigger a warning.
+- `--no_setup`: Start replaying without waiting for user input.
 - `-d, --replay_delay`: Delay in between replaying blocks.
 - `--send_as_unsigned`: **Anvil only**. Send unsigned transactions when replaying. May improve performance slightly.
 
