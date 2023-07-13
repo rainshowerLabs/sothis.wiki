@@ -18,5 +18,6 @@ To use this mode you need to specify the following parameters:
 - `--block_listen_time`: Period at which we listen for new blocks.
 - `--send_as_unsigned`: **Anvil only**. Send unsigned transactions when replaying. May improve performance slightly.
 
-# Testing protocols with the Historic mode
-Please see the dedicated testing with sothis page here (SOON)
+## Using the live mode in conjunction with the tracking mode
+
+If you are looking to track a storage variable on a live network, you can do so by running 2 instances of sothis. One for live replay, and the other in the tracking mode. 
