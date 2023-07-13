@@ -18,3 +18,6 @@ To use this mode you need to specify the following parameters:
 
 # Testing protocols with the Historic mode
 Please see the dedicated testing with sothis page here (SOON)
+
+# FAQ and troubleshooting
+Please see the dedicated FAQ section on the sidebar.
