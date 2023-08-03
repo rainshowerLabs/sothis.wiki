@@ -7,7 +7,7 @@ It has 5 mode:
 * `live` - Replay blocks as they come to a a local testnet node. Useful for experimenting and testing interactions on a production network without risking funds.
 * `track` - Track the change of a storage slot. Designed to be used with the live and historic modes.
 * `fast_track` - Track the changes of a historic storage slot. 
-* `call_track` - `eth_call` a range of blocks and log the output. 
+* `call_track` - `eth_call` a range of blocks and log the results. 
 
 For more details, check the associated wiki page for each mode.
 
