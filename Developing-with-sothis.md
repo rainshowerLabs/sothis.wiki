@@ -3,7 +3,7 @@ Sothis can be used as a rust crate in your projects. You can add it to your proj
 
 ## RPC
 
-Sothis has a lightweight wrapper built around the Eth JSON-RPC spec. It supports most common calls and some anvil/hardhat ones. It depends on serde and reqwest. `RpcConnection` can be used as an alternative to `ethers-rs` and `alloy` in most cases. Check out the examples below for more info:
+Sothis has a lightweight wrapper built around the Eth JSON-RPC spec. It supports most common calls and some anvil/hardhat ones. It depends on serde and reqwest. `RpcConnection` can be used as an alternative to `ethers-rs` and `alloy-rs` in most cases. Check out the examples below for more info:
 
 ## Examples
 
