@@ -19,6 +19,7 @@ To stop tracking, either send a `SIGTERM` or a `SIGINT`(ctrl-c) to the process, 
 
 ## Optional parameters
 - `--terminal_block`: Final block sothis will track. If not specified, sothis will track until terminated.
+- `--decimal`: Output block numbers and values as decimals. **_Note:_** If the values are too large for u64, you might get overflows or other undefined behaviour.
 - `--filename`: Name of our output file. The default filename is formatted as: `address-{}-slot-{}-timestamp-{}.json`.
 - `--path`: Path to our output file. The default path is the current directory.
 
