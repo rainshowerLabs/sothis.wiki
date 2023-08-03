@@ -12,7 +12,7 @@ To stop tracking prematurely, either send a `SIGTERM` or a `SIGINT`(ctrl-c) to t
 
 # Usage
 
-- `--mode track`: Used to denote we are using the tracking mode.
+- `--mode fast_track`: Used to denote we are using the tracking mode.
 - `--source_rpc`: RPC of the node we are getting data from.
 - `--contract_address`: Address of the contract we are reading storage from.
 - `--storage_slot`: The storage slot of the contract.
