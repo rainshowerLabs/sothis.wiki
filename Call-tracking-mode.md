@@ -1,4 +1,4 @@
-The fast tracking mode is used to note the changes of the output of `eth_call` over time. `eth_call` is a JSON-RPC method that _allows you to simulate a transaction and see its output._ As an example, we can use the call tracking mode to query historical chainlink oracle prices over time:
+The call tracking mode is used to note the changes of the output of `eth_call` over time. `eth_call` is a JSON-RPC method that _allows you to simulate a transaction and see its output._ As an example, we can use the call tracking mode to query historical chainlink oracle prices over time:
 
 ## Example
 
